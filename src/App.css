@@ -1,0 +1,169 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.encabezado {
+  background: #1976d2;
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.encabezado h1 {
+  margin: 0 0 5px;
+}
+
+.encabezado p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.contenido {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.formulario,
+.registros {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.formulario h2,
+.registros h2 {
+  margin-top: 0;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  flex: 1;
+}
+
+.fila {
+  display: flex;
+  gap: 15px;
+}
+
+.campo label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+.campo-check label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+.contador {
+  align-self: flex-end;
+  color: #777;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.formulario button {
+  width: 100%;
+  background: #1976d2;
+  color: #fff;
+  padding: 12px;
+}
+
+.formulario button:hover {
+  background: #125ea8;
+}
+
+.formulario button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.alerta {
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin: 15px 0 0;
+}
+
+.exito {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.fallo {
+  background: #fdecea;
+  color: #c62828;
+}
+
+.vacio {
+  color: #777;
+  font-style: italic;
+}
+
+.lista-registros {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-registros li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.lista-registros span {
+  color: #555;
+}
+
+.lista-registros small {
+  color: #888;
+}
+
+@media (max-width: 800px) {
+  .contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .fila {
+    flex-direction: column;
+    gap: 0;
+  }
+}
